@@ -1,0 +1,16 @@
+{
+  "name": "@instago/biztime",
+  "version": "1.0.1",
+  "description": "Module biztime",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "biztime"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}

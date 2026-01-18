@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>biztime Documentation</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+      }
+      .intro {
+        font-size: 16px;
+        color: #e2e8f0;
+      }
+      p {
+        margin: 0 0 16px;
+        color: #cbd5f5;
+      }
+      ul {
+        margin: 12px 0 0;
+        padding-left: 18px;
+      }
+      a {
+        color: #93c5fd;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .muted {
+        color: #94a3b8;
+        font-size: 14px;
+        margin: 6px 0 0;
+      }
+      .code {
+        background: #0b1220;
+        border: 1px solid #1e293b;
+        border-radius: 10px;
+        padding: 16px;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #e2e8f0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>module/biztime - V8 module</h1>
+      <p class="intro">module/biztime - V8 module</p>
+      <p class="muted">Learn more at <a href="https://instago.ai" target="_blank" rel="noopener">https://instago.ai</a>.</p>
+      <div class="section">
+        <h2>Technical reference</h2>
+        <p>module/biztime - V8 module</p>
+<p>This module is a small utility wrapper intended as a starting point for workflow helpers. It keeps behavior predictable and lightweight for running inside the V8 runtime.</p>
+<p>Learn more about Instago at https://instago.ai.</p>
+<h2>Technical reference</h2>
+<p>Exports</p>
+<ul>
+<li>example(args)</li>
+</ul>
+<p>Usage</p>
+<pre class="code"><code>
+const biztime = require(&#x27;biztime@latest&#x27;);
+
+const res = biztime.example({ message: &#x27;hello&#x27; });
+</code></pre>
+<p>Configuration</p>
+<ul>
+<li>No required or optional environment keys.</li>
+<li>No configure(...) function is exported.</li>
+</ul>
+<p>Examples</p>
+<pre class="code"><code>
+const biztime = require(&#x27;biztime@latest&#x27;);
+
+const result = biztime.example({ input: 123 });
+// result -&gt; { ok: true, args: { input: 123 } }
+</code></pre>
+      </div>
+      
+    </main>
+  </body>
+</html>
